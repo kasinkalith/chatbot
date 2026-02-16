@@ -1,0 +1,52 @@
+[
+  {
+    "sender": "user",
+    "message": "S3 File Upload Logger",
+    "timestamp": "24/11/2025, 10:29 AM"
+  },
+  {
+    "sender": "bot",
+    "message": "<br>\ud83d\udca1 <strong>Stored Information</strong><br>Ensure the truck load is properly secured and does not exceed the maximum weight limit.<br><br>\ud83d\udcc4 <strong>From PDF</strong><br><em>Section 1:</em> File Type Validator \u2022 Project: Check uploaded files in S3; move invalid types to a separate folder...<br><br><em>Section 2:</em> S3 File Filter System \u2022 Project: Check uploaded files in S3; if it is image it is valid otherwise invalid...<br><br><em>Section 3:</em> unquote_plus(event['Records'][0]['s3']['object']['key']) print(f\"File uploaded: {key} in bucket: {bucket}\") # Check if file extension is valid if not any(key...<br><br>\ud83d\udcda <strong>Wikipedia</strong><br>Blackbird (formerly named FORscene) is an integrated internet video platform, video editing software, covering non-linear editing and publishing for broadcast, web and mobile.\nDesigned by Blackbird plc to allow collaborative editing of video at resolutions of up to 540p and up to 60 frames per second on bandwidths as low as 2MBit/s, it is capable of video logging, reviewing, publishing and hosting through HD and 4K to UHD quality from original sources.<br><br>\ud83d\udd0e <strong>Google Search</strong><br>Log file upload/deletion actions on amazon s3 via the management ...\nDec 13, 2017 ... CloudTrail allows object level logging of events via API calls, as well as a few management console actions, like signing in to the console.\nSource: https://stackoverflow.com/questions/47783764/log-file-upload-deletion-actions-on-amazon-s3-via-the-management-console<br>",
+    "timestamp": "24/11/2025, 10:29 AM"
+  },
+  {
+    "sender": "user",
+    "message": "kasin",
+    "timestamp": "24/11/2025, 10:31 AM"
+  },
+  {
+    "sender": "bot",
+    "message": "<br>\ud83d\udca1 <strong>Stored Information</strong><br>handsome<br><br>\ud83d\udcda <strong>Wikipedia</strong><br>Kasin (Persian: \u0643\u0627\u0633\u064a\u0646) is a village in Ozomdel-e Jonubi Rural District of the Central District in Varzaqan County, East Azerbaijan province, Iran.\n\n\n== Demographics ==\n\n\n=== Population ===\nAt the time of the 2006 National Census, the village's population was 1,917 in 430 households.<br><br>\ud83d\udd0e <strong>Google Search</strong><br>Sondre Kasin (@mrkasin) \u2022 Instagram photos and videos\n4.3K+ followers \u00b7 2.9K+ following \u00b7 486 posts \u00b7 @mrkasin: \u201cDirector of Bars @undercote @cotekoreansteakhouse @coqodaq @550madison @millimsg\u201d\nSource: https://www.instagram.com/mrkasin/?hl=en<br>",
+    "timestamp": "24/11/2025, 10:31 AM"
+  },
+  {
+    "sender": "user",
+    "message": "S3 File Upload Logger",
+    "timestamp": "24/11/2025, 10:32 AM"
+  },
+  {
+    "sender": "bot",
+    "message": "<br>\ud83d\udca1 <strong>Stored Information</strong><br>Ensure the truck load is properly secured and does not exceed the maximum weight limit.<br><br>\ud83d\udcc4 <strong>From PDF</strong><br><em>Section 1:</em> File Type Validator \u2022 Project: Check uploaded files in S3; move invalid types to a separate folder...<br><br><em>Section 2:</em> S3 File Filter System \u2022 Project: Check uploaded files in S3; if it is image it is valid otherwise invalid...<br><br><em>Section 3:</em> unquote_plus(event['Records'][0]['s3']['object']['key']) print(f\"File uploaded: {key} in bucket: {bucket}\") # Check if file extension is valid if not any(key...<br><br>\ud83d\udcda <strong>Wikipedia</strong><br>Blackbird (formerly named FORscene) is an integrated internet video platform, video editing software, covering non-linear editing and publishing for broadcast, web and mobile.\nDesigned by Blackbird plc to allow collaborative editing of video at resolutions of up to 540p and up to 60 frames per second on bandwidths as low as 2MBit/s, it is capable of video logging, reviewing, publishing and hosting through HD and 4K to UHD quality from original sources.<br><br>\ud83d\udd0e <strong>Google Search</strong><br>Log file upload/deletion actions on amazon s3 via the management ...\nDec 13, 2017 ... CloudTrail allows object level logging of events via API calls, as well as a few management console actions, like signing in to the console.\nSource: https://stackoverflow.com/questions/47783764/log-file-upload-deletion-actions-on-amazon-s3-via-the-management-console<br>",
+    "timestamp": "24/11/2025, 10:32 AM"
+  },
+  {
+    "sender": "bot",
+    "message": "PDF uploaded and processed successfully!",
+    "timestamp": "24/11/2025, 10:42 AM"
+  },
+  {
+    "sender": "bot",
+    "message": "PDF uploaded and processed successfully!",
+    "timestamp": "24/11/2025, 10:43 AM"
+  },
+  {
+    "sender": "user",
+    "message": "mini",
+    "timestamp": "24/11/2025, 10:43 AM"
+  },
+  {
+    "sender": "bot",
+    "message": "<br>\ud83d\udcc4 <strong>From PDF</strong><br><em>Section 1:</em> Machine Learning Techniques Mini Project Done By: Mohamed Kalith K 230171601101 - AI & DS B Mohammed Farish D \u2013 230171601124 - AI & DS B Muhammed Sayeedur Rahman \u2013 230171601132 - AI & DS B Music Recommendation System Using K-Means Clustering on Spotify Audio Features Project Overview This project implements an unsupervised machine learning approach to cluster songs based on their audio characteristics and build a content- based recommendation system...<br><br><em>Section 2:</em> The \"elbow point\" where inertia reduction diminishes indicates the optimal cluster count...<br><br><em>Section 3:</em> For example: \u2022 Cluster 0: High-energy dance tracks (high danceability, energy, tempo) \u2022 Cluster 1: Acoustic ballads (high acousticness, low energy) \u2022 Cluster 2: Instrumental pieces (high instrumentalness) \u2022 Cluster 3: Mid-tempo pop songs (balanced features) These interpretations should be validated by examining feature means for each cluster...<br><br>\ud83d\udcda <strong>Wikipedia</strong><br>The Mini is a two-door, four-seat small car produced for four decades over a single generation, with many names and variants, by the British Motor Corporation (BMC) and its successors British Leyland and the Rover Group, and finally (briefly) under BMW ownership. Minis were built as fastbacks, estates, convertibles, and various other body styles.<br><br>\ud83d\udd0e <strong>Google Search</strong><br>MINI USA Official Site | Compact Cars & SUVs\nWelcome to the Official Site for MINI USA. Learn all about our latest models, build your own, browse inventory, offers, find authorized dealer information\u00a0...\nSource: https://www.miniusa.com/<br>",
+    "timestamp": "24/11/2025, 10:43 AM"
+  }
+]

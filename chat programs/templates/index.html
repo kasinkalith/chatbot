@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KASKAL CHATBOT</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+  <div class="logo-title">
+    <img src="{{ url_for('static', filename='logo.png') }}" alt="Logo" class="logo">
+    <h1>KASKAL CHATBOT</h1>
+  </div>
+</div>
+
+
+    <div id="chat-box" class="chat-box"></div>
+
+    <div class="input-area">
+      <input type="file" id="pdf-file" accept=".pdf" hidden />
+      <button type="button" onclick="document.getElementById('pdf-file').click()">📂 Choose PDF</button>
+      <button onclick="uploadPDF()">📤 Upload PDF</button>
+      <button onclick="clearPDF()">🗑️ Clear PDF</button>
+      <button onclick="clearHistory()">🧹 Clear Chat</button>
+      <input type="text" id="message" placeholder="Type your message..." autofocus>
+      <button id="send">➤</button>
+      <button onclick="startVoice()" type="button">🎤</button>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
